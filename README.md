@@ -1,6 +1,7 @@
 # Huurbaken — Direct Acquisition of Rented German Real Estate
 
-**Live Demo:** [https://huurbaken.vercel.app](https://huurbaken.vercel.app)
+**Live Demo:** [https://huurbaken-gules.vercel.app](https://huurbaken-gules.vercel.app)  
+**Repository:** [https://github.com/shabbirahmedshuvo01/Huurbaken](https://github.com/shabbirahmedshuvo01/Huurbaken)
 
 **Huurbaken** is a production-ready, bilingual (`NL` / `EN`) web application for a fictional German real estate acquisition company that purchases rented apartments (*Eigentumswohnung*), multi-family buildings (*Mehrfamilienhaus*), and residential portfolios directly from Dutch and international landlords.
 

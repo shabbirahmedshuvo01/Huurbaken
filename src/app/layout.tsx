@@ -20,9 +20,20 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://huurbaken-gules.vercel.app"),
   title: "Huurbaken | Direct Acquisition of Rented German Real Estate",
   description:
     "Sell your rented German apartment, Mehrfamilienhaus, or residential portfolio directly to Huurbaken. Non-binding 48h offer, 0% broker fee, full tenant privacy.",
+  openGraph: {
+    type: "website",
+    url: "https://huurbaken-gules.vercel.app",
+    siteName: "Huurbaken",
+    title: "Huurbaken | Direct Acquisition of Rented German Real Estate",
+    description:
+      "Sell your rented German apartment, Mehrfamilienhaus, or residential portfolio directly to Huurbaken. Non-binding 48h offer, 0% broker fee, full tenant privacy.",
+    locale: "en_US",
+    alternateLocale: ["nl_NL"],
+  },
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },
