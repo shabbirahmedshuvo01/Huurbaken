@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="56" viewBox="0 0 260 56" fill="none" role="img" aria-label="Huurbaken">
+  <!-- Rounded architectural keystone badge -->
+  <rect x="2" y="4" width="48" height="48" rx="12" fill="#0F2942"/>
+  <rect x="3" y="5" width="46" height="46" rx="11" stroke="#1E3A5F" stroke-width="1.5"/>
+
+  <!-- Subtle architectural keystone notch at top -->
+  <path d="M22 4H30L28.5 8.5H23.5L22 4Z" fill="#1E3A5F"/>
+
+  <!-- Crisp white gable roof and house outline -->
+  <path
+    d="M12.5 26.5L26 15.5L39.5 26.5"
+    stroke="#FFFFFF"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M16 24V40.5H36V24"
+    stroke="#FFFFFF"
+    stroke-width="2.4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Architectural base threshold -->
+  <path
+    d="M22.5 40.5V33.5H29.5V40.5"
+    stroke="#FFFFFF"
+    stroke-width="2.1"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Warm Amber Copper beacon dot -->
+  <circle cx="26" cy="25.5" r="3.4" fill="#D97706"/>
+  <circle cx="26" cy="25.5" r="5.5" stroke="#D97706" stroke-opacity="0.35" stroke-width="1.2"/>
+
+  <!-- Bold wordmark -->
+  <text
+    x="62"
+    y="37"
+    font-family="'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif"
+    font-size="27"
+    font-weight="800"
+    letter-spacing="-0.7"
+  >
+    <tspan fill="#0F172A">Huur</tspan><tspan fill="#D97706">baken</tspan>
+  </text>
+</svg>
